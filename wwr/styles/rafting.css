@@ -4,7 +4,7 @@
     --accent2-color: #F4EBDD;
     --highlight-color: #D9A441;
 
-    --heading-font: Georgia, "Times New Roman" serif;
+    --heading-font: Georgia, "Times New Roman", serif;
     --body-font: Arial, Helvetica, sans-serif;
 }
 
@@ -27,20 +27,33 @@ footer {
     text-align: center;
 }
 
-header nav ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    font-family: var(--heading-font);
+header {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
 }
 
 header img {
     display: block;
-    width: 250px;
+    width: 120px;
     height: auto;
     margin: 0 auto;
     filter: drop-shadow(0 4px 6px rgb(0 0 0 / 25%));
+}
+
+header nav {
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+    font-family: var(--heading-font);
 }
 
 h1,
@@ -64,6 +77,7 @@ article {
 .socialmedia img {
     width: 32px;
     height: auto;
+    display: block;
 }
 
 .hero {
@@ -115,4 +129,71 @@ h1 {
 
 .hero article p {
     text-align: justify;
+}
+
+.history {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 16px;
+}
+
+.history h2 {
+    grid-column: 1 / -1;
+}
+
+.history p {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.history img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.adventures {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.adventures h2 {
+    grid-column: 1 / -1;
+}
+
+.adventures img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.adventures figcaption {
+    margin-top: 6px;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+}
+
+footer > p {
+    grid-column: 2;
+    margin: 0;
+    padding: 0;
+}
+
+footer .socialmedia {
+    grid-column: 3;
+    display: flex;
+    gap: 10px;
+    justify-self: end;
+    margin: 0;
+    padding: 0;
 }
