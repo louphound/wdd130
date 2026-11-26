@@ -1,0 +1,159 @@
+/* Custom properties */
+:root {
+    --page-background: #EEEAE1;
+    --form-background: #FAF8F2;
+    --primary-text: #3D4A39;
+    --accent-color: #53664A;
+    --input-background: #ffffff;
+    --button-text: #ffffff;
+    --accessible-input-borders: #858c7d;
+    --secondary-text-and-placeholder-text: #656c60;
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+}
+
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styles */
+body {
+    font-family: var(--body-font);
+    font-size: 1rem;
+    color: var(--primary-text);
+    background-color: var(--page-background);
+    line-height: 1.5;
+}
+
+/* Header and headings */
+header {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+h1 {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+/* Form */
+form {
+    max-width: 650px;
+    margin: 1rem auto;
+    padding: 1.5rem;
+    border: 1px solid var(--accessible-input-borders);
+    background-color: var(--form-background);
+    border-radius: 8px;
+    display: grid;
+    gap: 1rem;
+}
+
+/* Fieldsets */
+fieldset {
+    display: grid;
+    gap: .75rem;
+    padding: 1rem;
+    border: 1px solid var(--accessible-input-borders);
+    border-radius: 4px;
+}
+
+/* Fieldset legends */
+legend {
+    font-family: var(--heading-font);
+    font-size: 1.25rem;
+    padding: 0 0.5rem;
+    color: var(--accent-color);
+}
+
+/* Form item layout */
+.form-item {
+    display: grid;
+    align-items: center;
+}
+
+.label-narrow {
+    grid-template-columns: 1fr 2fr;
+}
+
+.label-wide {
+    grid-template-columns: 3fr 1fr;
+}
+
+/* Form control typography */
+input,
+button,
+select,
+textarea {
+    font-family: var(--body-font);
+}
+
+/* Form labels */
+label {
+    text-align: right;
+    padding-right: 0.5rem;
+}
+
+/* Form controls */
+input,
+select,
+textarea {
+    padding: 0.5rem;
+    font-size: 1.1rem;
+    border: 1px solid var(--accessible-input-borders);
+    border-radius: 4px;
+    background-color: var(--input-background);
+    color: var(--primary-text);
+}
+
+input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    vertical-align: bottom;
+    accent-color: var(--accent-color);
+}
+
+/* Placeholder text */
+textarea::placeholder {
+    color: var(--secondary-text-and-placeholder-text);
+    opacity: 1;
+}
+
+/* Submit Button */
+button {
+    background-color: var(--accent-color);
+    color: var(--button-text);
+    padding: 0.75rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: 1px solid var(--accessible-input-borders);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Hover state */
+button:hover {
+    background-color: var(--primary-text);
+}
+
+/* Keyboard focus states */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--primary-text);
+    outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: .875rem;
+    color: var(--secondary-text-and-placeholder-text);
+    padding: 1rem;
+    max-width: 650px;
+    margin: 0 auto;
+}
