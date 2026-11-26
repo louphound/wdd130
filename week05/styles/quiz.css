@@ -1,0 +1,88 @@
+:root {
+    --page-background: #EEEAE1;
+    --form-background: #FAF8F2;
+    --primary-text: #3D4A39;
+    --accent-color: #53664A;
+    --input-background: #ffffff;
+    --button-text: #ffffff;
+    --accessible-input-borders: #858c7d;
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page styles */
+body {
+    font-family: var(--body-font);
+    font-size: 1rem;
+    color: var(--primary-text);
+    background-color: var(--page-background);
+    line-height: 1.5;
+}
+
+/* Header and headings */
+header {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+h1 {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+/* Form */
+form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    max-width: 600px;
+    margin: 1rem auto;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background-color: var(--form-background);
+}
+
+/* Form labels */
+label {
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+/* Form controls */
+input,
+textarea,
+select {
+    padding: 0.75rem;
+    width: 100%;
+    font-size: 1rem;
+    font-family: var(--body-font);
+    color: var(--primary-text);
+    background-color: var(--input-background);
+    border: 1px solid var(--accessible-input-borders);
+    border-radius: 4px;
+}
+
+/* Submit Button */
+button {
+    background-color: var(--accent-color);
+    color: var(--button-text);
+    margin-top: 1rem;
+    padding: 0.75rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: 1px solid var(--accessible-input-borders);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Hover state */
+button:hover {
+    background-color: var(--primary-text);
+}
