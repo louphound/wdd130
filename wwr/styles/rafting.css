@@ -22,7 +22,8 @@ body {
 header,
 main,
 footer {
-    width: 840px;
+    width: 100%;
+    max-width: 840px;
     margin: 0 auto;
     text-align: center;
 }
@@ -94,7 +95,7 @@ article {
 
 }
 
-h1 {
+.hero h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -154,25 +155,171 @@ h1 {
     height: auto;
 }
 
-.adventures {
+.adventures,
+.employees {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 12px;
 }
 
-.adventures h2 {
+.adventures {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.employees {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 24px;
+    background-color: var(--accent2-color);
+    border-radius: 12px;
+}
+
+.adventures h2,
+.employees h2 {
     grid-column: 1 / -1;
 }
 
-.adventures img {
+.adventures img,
+.employees img {
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
 }
 
-.adventures figcaption {
+.adventures figcaption,
+.employees figcaption {
     margin-top: 6px;
+}
+
+.employees img {
+    max-width: 180px;
+    margin: 0 auto;
+    border-radius: 12px;
+}
+
+.employees figcaption {
+    line-height: 1.5;
+}
+
+.company-info h1 {
+    margin-bottom: 16px;
+}
+
+.company-info address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.company-info p {
+    margin: 4px 0;
+    padding: 0;
+}
+
+.company-info a {
+    color: var(--primary-color);
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 16px;
+    padding: 8px;
+}
+
+.contact-layout iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    border: 0;
+    border-radius: 12px;
+}
+
+.contact-layout form {
+    display: grid;
+    gap: 12px;
+    padding: 20px;
+    background-color: var(--accent2-color);
+    border: 2px solid var(--highlight-color);
+    border-radius: 12px;
+    text-align: left;
+}
+
+.contact-layout form h2 {
+    text-align: center;
+}
+
+.form-item {
+    display: grid;
+    gap: 6px;
+}
+
+.contact-layout input[type="text"],
+.contact-layout input[type="email"],
+.contact-layout textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--accent1-color);
+    border-radius: 6px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+.contact-layout fieldset {
+    display: grid;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid var(--accent1-color);
+    border-radius: 6px;
+}
+
+.contact-layout legend {
+    padding: 0 6px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.radio-option,
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-layout input[type="radio"],
+.contact-layout input[type="checkbox"] {
+    accent-color: var(--primary-color);
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.contact-layout textarea {
+    resize: vertical;
+}
+
+.contact-layout button {
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    border: 0;
+    border-radius: 6px;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-layout button:hover {
+    background-color: var(--highlight-color);
+    color: var(--primary-color);
+}
+
+.contact-layout input:focus-visible,
+.contact-layout textarea:focus-visible,
+.contact-layout button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
 }
 
 footer {
@@ -183,7 +330,7 @@ footer {
     padding: 12px 16px;
 }
 
-footer > p {
+footer>p {
     grid-column: 2;
     margin: 0;
     padding: 0;

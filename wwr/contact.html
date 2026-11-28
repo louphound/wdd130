@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!--28th November 2026-->
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Canyon Current Rafting</title>
+    <meta name="description"
+        content="Contact Canyon Current Rafting for information about whitewater rafting adventures, trip reservations, and questions. Our team is here to help you plan your next river adventure.">
+    <meta name="author" content="Tavia Riley">
+
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png"
+            alt="Canyon Current Rafting logo featuring golden canyon cliffs and flowing blue rapids">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="company-info">
+            <h1>Canyon Current Rafting</h1>
+            <address>
+                <p>100 Canyon Current Way<br>
+                    Page, AZ 86040</p>
+                <p>Phone: <a href="tel:+19285550142">(928) 555-0142</a></p>
+                <p>Email: <a href="mailto:info@canyoncurrent.example">info@canyoncurrent.example</a></p>
+            </address>
+        </section>
+        <div class="contact-layout">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d102048.27618455773!2d-111.52147494999998!3d36.937960999999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8734135bfdcd758f%3A0x6e982f5153384e39!2sPage%2C%20AZ!5e0!3m2!1sen!2sus!4v1795887174040!5m2!1sen!2sus"
+                width="600" height="450" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin" title="Map of Page, Arizona">
+            </iframe>
+            <form method="post">
+                <h2>Contact Us</h2>
+                <div class="form-item">
+                    <label for="fullname">Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </div>
+                <div class="form-item">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <fieldset>
+                    <legend>Purpose of Message</legend>
+
+                    <div class="radio-option">
+                        <input type="radio" id="general" name="purpose" value="general" required>
+                        <label for="general">General Inquiry</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
+                        <label for="reservation">Reservation Question</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                        <label for="suggestion">Website Suggestion</label>
+                    </div>
+                </fieldset>
+                <div class="form-item">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+        <section class="employees">
+            <h2>We Are Here to Serve You</h2>
+
+            <figure>
+                <img src="images/employee-george.webp" alt="Smiling river guide wearing a black t-shirt">
+                <figcaption>
+                    <strong>George Bennett</strong><br>
+                    Lead River Guide
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/employee-martin.webp" alt="Expedition coordinator standing beside a river">
+                <figcaption>
+                    <strong>Martin Rivers</strong><br>
+                    Expedition Coordinator
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/employee-maya.webp" alt="Smiling guest services manager in yellow jacket">
+                <figcaption>
+                    <strong>Maya Collins</strong><br>
+                    Guest Services Manager
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 | Canyon Current Rafting | Tavia Riley</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook Icon">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.png" alt="LinkedIn Icon">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram Icon">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
